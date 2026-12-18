@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kept. — villa management · santa teresa, costa rica.</title>
+<meta name="claude:search" content="Design option C for the kept. website, villa management in Santa Teresa, in English. Ocean direction: thin line illustrations, a background grid, serif headings and a blue thread with a dot that follows the reader. It has every section of the site: owner app, how it works, tech, the difference, the house kit, villas, included and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+:root{--bg:#F2F4F3;--card:#FAFBFA;--ink:#0D1A1E;--mute:#56676B;--line:rgba(13,26,30,.09);--sea:#1D5C78;--aqua:#9CCFC8;--pale:#E6EFEE;--deep:#0B2630;--serif:'Instrument Serif',Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.mono{font-family:'JetBrains Mono',var(--sans);font-size:12px;letter-spacing:.02em;color:var(--mute)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1;margin:0}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(20px,4vw,64px)}
+.g6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}.w>span{display:inline-block}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--sea);color:#fff;text-decoration:none;font-size:15px;font-weight:500;border:0;cursor:pointer;font-family:var(--sans);transition:background .3s}
+.btn:hover{background:var(--deep)}.btn::after{content:"→"}[dir=rtl] .btn::after{content:"←"}
+.link{text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;font-size:15px}
+:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
+section{position:relative}
+.sec{padding:clamp(110px,13vw,190px) 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(40px,5vw,72px);flex-wrap:wrap}
+.sec-h h2{font-size:clamp(46px,6.2vw,100px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.grid-lines{position:fixed;inset:0;z-index:0;pointer-events:none}
+.grid-lines .wrap{height:100%;display:grid;grid-template-columns:repeat(6,1fr)}
+.grid-lines i{border-inline-start:1px solid var(--line)}.grid-lines i:last-child{border-inline-end:1px solid var(--line)}
+@media(max-width:820px){.grid-lines .wrap{grid-template-columns:repeat(2,1fr)}.grid-lines i:nth-child(n+3){display:none}.grid-lines i:nth-child(2){border-inline-end:1px solid var(--line)}}
+</style>
+<div class="grid-lines" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s,box-shadow .4s}
+.top{color:#fff;background:linear-gradient(180deg,rgba(6,20,24,.6),rgba(6,20,24,0))}.top .logo i{background:var(--aqua)}.top.solid .logo i{background:var(--sea)}.top:not(.solid) nav a{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}.top.solid nav a{text-shadow:none}.top .langs{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)}.top .langs a{color:rgba(255,255,255,.8)}.top .langs a[aria-current]{background:#fff;color:var(--ink)}
+.top.solid{color:var(--ink);background:rgba(242,244,243,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}.top.solid nav a,.top.solid .langs a{color:var(--mute)}.top.solid .langs{background:rgba(255,255,255,.5);border-color:var(--line)}.top.solid .langs a[aria-current]{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.logo{font-family:'Instrument Serif',serif;font-size:32px;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:8px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--sea);display:inline-block}
+.top nav{display:flex;gap:28px}.top nav a{text-decoration:none;font-size:14px;color:var(--mute)}.top nav a:hover{color:var(--ink)}
+.tr-r{display:flex;align-items:center;gap:14px}
+.langs{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(255,255,255,.5)}
+.langs a{min-width:40px;min-height:36px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font:12px 'JetBrains Mono',monospace;text-decoration:none;color:var(--mute)}
+.langs a[aria-current]{background:var(--ink);color:#fff}
+@media(max-width:980px){.top nav{display:none}}
+@media(max-width:560px){.top .btn{display:none}}
+</style>
+<header class="top"><div class="wrap">
+<a class="logo" href="#top" dir="ltr" aria-label="kept."><i aria-hidden="true"></i>kept.</a>
+<nav aria-label="Main"><a href="#how">how it works.</a><a href="#diff">the difference.</a><a href="#tech">technology.</a><a href="#villas" hidden>villas.</a></nav>
+<div class="tr-r"><div class="langs" aria-label="Language"><a href="c-en.html" lang="en" aria-current="page">EN</a><a href="c.html" lang="es">ES</a><a href="c-he.html" lang="he">עב</a></div><a class="btn" href="#contact">get a proposal.</a></div>
+</div></header>
+
+<style>
+.hero{position:relative;height:100vh;min-height:680px;z-index:1;overflow:hidden;background:#3E5A55;color:#fff}
+.hero .art{position:absolute;inset:0}
+.hero .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,20,24,.62) 0%,rgba(6,20,24,.3) 45%,rgba(6,20,24,0) 70%),linear-gradient(0deg,rgba(6,20,24,.45),rgba(6,20,24,0) 40%)}
+[dir=rtl] .hero .art::after{background:linear-gradient(270deg,rgba(6,20,24,.62) 0%,rgba(6,20,24,.3) 45%,rgba(6,20,24,0) 70%),linear-gradient(0deg,rgba(6,20,24,.45),rgba(6,20,24,0) 40%)}
+.cap{position:absolute;inset-inline-end:12px;bottom:10px;z-index:1;font:10px 'JetBrains Mono',monospace;color:rgba(255,255,255,.8)}
+.hero-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:56px}
+.hero h1{font-size:clamp(50px,7vw,118px);line-height:.95;max-width:9.5em}
+.hero h1 .b{color:#CDE6E2;font-style:italic}
+[dir=rtl] .hero h1 .b{font-style:normal}
+.hero .mono{color:rgba(255,255,255,.8)}
+.hero .lead{margin:24px 0 0;max-width:36ch;font-size:18px;color:rgba(255,255,255,.9)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin-top:28px}
+.hero .btn{background:#fff;color:var(--ink)}.hero .btn:hover{background:var(--aqua)}
+.fast{display:inline-flex;gap:10px;align-items:center;margin-top:24px;background:rgba(6,20,24,.35);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:10px 16px;font-size:14px;align-self:flex-start}
+.fast svg{width:16px;height:16px;flex:none}
+.fast svg *{stroke:#CDE6E2}
+.fast .hand{transform-origin:8px 8px;animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.hero{height:92vh}.hero .art::after{background:linear-gradient(0deg,rgba(6,20,24,.78) 20%,rgba(6,20,24,.1) 75%)!important}}
+</style>
+<section class="hero" id="top">
+<div class="art"><img src="img/hero.jpg" alt="" fetchpriority="high" onerror="this.remove()"></div>
+<div class="wrap hero-in">
+<span class="mono">villa management · santa teresa, costa rica.</span>
+<h1 style="margin-top:18px"><span class="ln">Your home, kept.</span><br><span class="ln b">Your rental, run.</span></h1>
+<p class="lead">Airbnb and direct bookings, run on our own tech. You watch it all, live, from your phone.</p>
+<div class="ctas"><a class="btn" href="#contact">get a proposal.</a><a class="link" href="#tech">see the tech.</a></div>
+<span class="fast"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="#1D5C78" stroke-width="1.4"/><path class="hand" d="M8 8V3.5" stroke="#1D5C78" stroke-width="1.4" stroke-linecap="round"/></svg>Something’s wrong? We’re on it in 30 min to 1 hour.</span>
+</div>
+</section>
+
+<main>
+<svg class="thread" aria-hidden="true"><path class="trail"/><path class="ink"/><circle class="head" r="6"/></svg>
+<style>
+main{position:relative;z-index:1}
+.thread{position:absolute;left:0;top:0;pointer-events:none;z-index:4;overflow:visible}
+.thread .trail{fill:none;stroke:rgba(13,26,30,.13);stroke-width:1}
+.thread .ink{fill:none;stroke:var(--sea);stroke-width:1.5}
+.thread .head{fill:var(--sea);stroke:var(--bg);stroke-width:3}
+.node{position:absolute;inset-inline-start:-36px;top:.42em;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--sea);background:var(--bg);transition:background .3s,transform .3s}
+.node.lit{background:var(--sea);transform:scale(1.35)}
+.has-node{position:relative}
+@media(max-width:900px){.thread,.node{display:none}}
+</style>
+
+<style>
+.app{background:var(--deep);color:#E6EEEC;z-index:3}
+.app .mono{color:var(--aqua)}
+.app-pin{min-height:100vh;display:grid;align-items:center;padding:100px 0}
+.app-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center}
+.app-l{grid-column:1/4;padding-inline-end:40px}
+.app h2{margin:14px 0 40px;font-size:clamp(44px,5.4vw,88px)}
+.tabs{list-style:none;margin:0;padding:0;border-top:1px solid rgba(230,238,236,.16)}
+.tabs li{display:grid;grid-template-columns:56px 1fr;align-items:baseline;padding:22px 0 0;opacity:.35;transition:opacity .5s}
+.tabs li.on{opacity:1}
+.tabs b{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1}
+.tabs .bar{grid-column:1/-1;height:1px;background:rgba(230,238,236,.16);margin-top:20px;overflow:hidden}
+.tabs .bar i{display:block;height:100%;width:0;background:var(--aqua)}
+.app-r{grid-column:4/7;display:flex;align-items:center;justify-content:center;gap:28px}
+[dir=rtl] .app-r{flex-direction:row-reverse}
+.demo-wa{background:var(--aqua);color:var(--deep);white-space:nowrap;align-self:flex-end;margin-bottom:60px}.demo-wa:hover{background:#fff}
+@media(max-width:1100px){.app-r{flex-direction:column-reverse}.demo-wa{align-self:center;margin:0}}
+.phone{width:320px;aspect-ratio:9/18.5;background:var(--card);color:var(--ink);border:9px solid #04141A;border-radius:44px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;font-size:13px;box-shadow:0 60px 100px -40px rgba(0,0,0,.8)}
+.phone .mono{color:var(--mute);font-size:10px}
+.phone .live{display:flex;justify-content:space-between}
+.phone .live i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#2E8B6B;margin-inline-end:6px;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.2}}
+.phone strong{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:#E5ECEB;border-radius:8px;padding:3px}
+.seg span{text-align:center;padding:6px 0;border-radius:6px;font-size:11px;transition:background .3s}
+.seg span.on{background:#fff}
+.pane{display:none}.pane.on{display:block}
+.r{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #E5ECEB;padding:10px 0}
+.r small{display:block;color:var(--mute);font-size:11px}
+.r em{font-style:normal;align-self:start;background:#E5ECEB;border-radius:4px;padding:1px 6px;font-size:10px;white-space:nowrap}
+.r em.ok{background:var(--aqua)}.r em.warn{background:#F1E3C4}
+@media(max-width:900px){.app-l,.app-r{grid-column:1/-1;padding:0}.app-r{margin-top:48px}.phone{width:min(320px,100%)}.tabs li{opacity:1}}
+</style>
+<section class="app" aria-label="Owner app"><div class="app-pin"><div class="wrap app-grid">
+<div class="app-l">
+<span class="mono">villa mareas · owner app · <span class="cn" dir="ltr">1 / 3</span></span>
+<h2 class="has-node"><span class="node" data-node style="border-color:var(--aqua);background:var(--deep)"></span>You watch it all, live, from your phone.</h2>
+<ol class="tabs"><li class="on"><span class="mono" dir="ltr">01</span><b>Live</b><span class="bar"><i></i></span></li><li><span class="mono" dir="ltr">02</span><b>Jobs</b><span class="bar"><i></i></span></li><li><span class="mono" dir="ltr">03</span><b>House</b><span class="bar"><i></i></span></li></ol>
+</div>
+<div class="app-r">
+<a class="btn demo-wa" href="https://wa.me/50686626700" target="_blank" rel="noopener">ask for a demo.</a>
+<div class="phone">
+<div class="live"><span class="mono">villa mareas · owner app</span><span class="mono"><i></i>live</span></div>
+<span>To the owner · this month</span><strong dir="ltr">$11,860</strong>
+<div class="seg"><span class="on">live</span><span>jobs</span><span>house</span></div>
+<div class="pane on"><div class="r"><span>Booking · 6 nights<small>Airbnb · payout $3,480</small></span><em class="ok">income</em></div><div class="r"><span>Hardware store · ₡38,500<small>Receipt read by AI</small></span><em class="ok">matched</em></div><div class="r"><span>Cleaning between stays<small>Clocked in on site · 3 h</small></span><em class="neutral">done</em></div><div class="r"><span>Bank statement · Nov<small>Checked line by line</small></span><em class="ok">reconciled</em></div></div><div class="pane"><div class="r"><span>Gate motor service<small>Quote $180</small></span><em class="warn">your ok</em></div><div class="r"><span>Pool pump replaced<small>$640 · photos before and after</small></span><em class="neutral">closed</em></div><div class="r"><span>Presence sensor · main bedroom<small>AC and lights</small></span><em class="neutral">closed</em></div><div class="r"><span>Weekly inspection<small>23 points · 12 photos</small></span><em class="neutral">done</em></div></div><div class="pane"><div class="r"><span>AC + lights · main bedroom<small>Off: no one home</small></span><em class="warn">saving</em></div><div class="r"><span>Internet<small>Signal checked in every room</small></span><em class="ok">online</em></div><div class="r"><span>Cameras · 4 exterior<small>Gate, driveway, pool, path</small></span><em class="ok">online</em></div><div class="r"><span>Guest guide<small>Opened · check-in 15:00</small></span><em class="ok">live</em></div></div>
+<span class="mono" style="margin-top:auto">demo · fictitious villa, sample figures.</span>
+</div>
+</div>
+</div></div></section>
+
+<style>
+.soft{background:var(--card);border-block:1px solid var(--line)}
+.soft-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.ai{grid-column:1/5;background:var(--deep);color:#E6EEEC;border-radius:4px;padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;min-height:420px;overflow:hidden}
+.ai .mono{color:var(--aqua)}
+.ai h3{font-size:clamp(34px,3.4vw,54px);margin-top:12px}
+.rc{position:relative}
+.paper{background:#fff;color:var(--ink);padding:20px;font:12px/1.7 'JetBrains Mono',monospace;transform:rotate(-2deg);box-shadow:0 30px 50px -30px rgba(0,0,0,.5)}
+.paper hr{border:0;border-top:1px dashed #b5c0c2;margin:10px 0}
+.scan{position:absolute;left:-6%;right:-6%;height:2px;background:var(--aqua);top:10%;box-shadow:0 0 18px var(--aqua);animation:scan 3.2s ease-in-out infinite alternate}
+@keyframes scan{to{top:88%}}
+.fields{display:grid;gap:6px;margin-top:14px}
+.fields div{display:flex;justify-content:space-between;gap:10px;background:rgba(230,238,236,.08);border:1px solid rgba(230,238,236,.14);padding:8px 12px;border-radius:4px;font-size:14px}
+.fields span{font:11px 'JetBrains Mono',monospace;color:#9FB2B4}
+.pic2{position:relative;overflow:hidden;margin:0;padding:0!important;border:0!important;min-height:420px}.pic2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pic2 .cap{top:12px;bottom:auto}
+.demo{grid-column:5/7;border:1px solid var(--ink);border-radius:4px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;transition:background .3s,color .3s}
+.demo:hover{background:var(--ink);color:#fff}.demo:hover .mono{color:#9FB2B4}
+.demo h3{font-size:clamp(32px,3vw,46px)}
+.demo .arrow{font-size:28px}
+.sc{grid-column:span 2;border-top:1px solid var(--ink);padding:22px 0 0}
+.sc h3{font-size:clamp(26px,2.4vw,34px);margin-bottom:8px}
+.rule{grid-column:1/-1;display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:15px}
+.rule i{width:8px;height:8px;border-radius:50%;background:var(--sea)}
+@media(max-width:900px){.ai,.demo,.sc{grid-column:1/-1}.ai{grid-template-columns:1fr}}
+</style>
+<section class="sec soft" id="tech"><div class="wrap">
+<div class="sec-h"><h2 class="rise has-node"><span class="node" data-node></span>The paperwork does itself.</h2><span class="mono">propTrack · built in santa teresa.</span></div>
+<div class="soft-grid">
+<article class="ai">
+<div><span class="mono" dir="ltr">AI.</span><h3>AI reads every receipt.</h3></div>
+<div class="rc" dir="ltr"><div class="paper">FERRETERÍA PLAYA<hr>2 × VALV PVC 1/2 ...... 19.250<br>TEFLÓN .................. 1.500<hr><b>TOTAL ₡ 38.500</b></div><div class="scan" aria-hidden="true"></div>
+<div class="fields" dir="ltr"><div><span>shop</span>Ferretería Playa</div><div><span>amount</span>₡38,500</div><div><span>category</span>Pool</div><div><span>bank</span>matched ✓</div></div></div>
+</article>
+<figure class="demo pic2"><img src="img/coffee.jpg" alt="" loading="lazy"></figure>
+<article class="sc"><h3>Reconciled with the bank.</h3><p class="mono">line by line, every month.</p></article><article class="sc"><h3>Jobs with photos.</h3><p class="mono">before, during, after.</p></article><article class="sc"><h3>A guide per guest.</h3><p class="mono">their language, their own PIN.</p></article>
+<p class="rule"><i></i>AI does the paperwork. A person signs off.</p>
+</div>
+</div></section>
+
+<style>
+.dark{background:var(--deep);color:#E6EEEC;z-index:3}
+.dark .mono,.dark .stp p,.dark .k p{color:#9FB2B4}
+.dark .stp .n,.dark .k .mono{color:var(--aqua)}
+.dark .steps{border-top-color:rgba(230,238,236,.5)}
+.dark .stp,.dark .k{border-color:rgba(230,238,236,.14)}
+.dark .node{border-color:var(--aqua);background:var(--deep)}
+.how.dark{border-top:1px solid rgba(230,238,236,.12)}
+.how-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
+.steps{grid-column:1/4;list-style:none;margin:0;padding:0}
+.ca{position:sticky;top:96px;background:#123744;border:1px solid rgba(230,238,236,.12);border-radius:6px;padding:clamp(24px,2.6vw,36px);min-height:300px;display:flex;flex-direction:column;justify-content:space-between;margin-bottom:24px;box-shadow:0 -24px 40px -24px rgba(0,0,0,.55);transform-origin:top center}
+.ca:nth-child(2){top:116px;background:#164150}.ca:nth-child(3){top:136px;background:#1A4B5C}
+.ca:nth-child(4){top:156px;background:var(--aqua);color:var(--deep)}.ca:nth-child(4) p,.ca:nth-child(4) .mono{color:#2C5A63!important}.ca:nth-child(4) .big{-webkit-text-stroke-color:rgba(11,38,48,.35)}
+.ca-top{display:flex;justify-content:space-between;align-items:flex-start}
+.ca .big{font-family:'Instrument Serif',serif;font-size:clamp(90px,9vw,150px);line-height:.75;color:transparent;-webkit-text-stroke:1px rgba(156,207,200,.45)}
+.ca h3{font-size:clamp(40px,4vw,64px)}
+.ca p{margin:10px 0 0;font-size:18px}
+.how .pic{position:sticky;top:96px}
+@media(max-width:820px){.ca{position:relative;top:0!important;min-height:220px}.how .pic{position:relative;top:0}}
+.how .art{grid-column:4/7;padding-inline-start:clamp(20px,4vw,60px)}
+.art svg{width:100%;height:auto;display:block}
+.pic{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:4/5;padding:0!important;margin-inline-start:clamp(20px,4vw,60px)!important}
+.pic img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover}
+.pic .cap{top:12px;bottom:auto}
+.kit .pic{aspect-ratio:4/3}
+.art .pin{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.art-note{display:block;margin-top:6px;text-align:end}
+@media(max-width:820px){.steps,.how .art{grid-column:1/-1;padding:0}.how .art{order:-1;margin-bottom:24px}}
+</style>
+<section class="sec how dark" id="how"><div class="wrap">
+<div class="sec-h"><h2 class="rise has-node"><span class="node" data-node></span>How it works.</h2></div>
+<div class="how-grid">
+<ol class="steps"><li class="ca"><div class="ca-top"><span class="mono" dir="ltr">01 / 04</span><span class="big" dir="ltr" aria-hidden="true">1</span></div><div><h3>We visit.</h3><p>A written proposal.</p></div></li><li class="ca"><div class="ca-top"><span class="mono" dir="ltr">02 / 04</span><span class="big" dir="ltr" aria-hidden="true">2</span></div><div><h3>We set up.</h3><p>Kit, photos, listing, guide.</p></div></li><li class="ca"><div class="ca-top"><span class="mono" dir="ltr">03 / 04</span><span class="big" dir="ltr" aria-hidden="true">3</span></div><div><h3>We run it.</h3><p>Guests, team, upkeep.</p></div></li><li class="ca"><div class="ca-top"><span class="mono" dir="ltr">04 / 04</span><span class="big" dir="ltr" aria-hidden="true">4</span></div><div><h3>You watch.</h3><p>Live app, monthly statement.</p></div></li></ol>
+<figure class="art pic" style="margin:0"><img src="img/gate.jpg" alt="" loading="lazy"></figure>
+</div>
+</div></section>
+
+<style>
+.diff h2{font-size:clamp(46px,6vw,96px);max-width:16ch}
+.diff h2 .b{color:var(--sea)}
+.tbl{border-top:1px solid var(--ink)}
+.tr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tr .k2{grid-column:1/2;padding-inline-end:12px}
+.tr .t{grid-column:2/4;color:#8E9C9E;padding-inline-end:16px}
+.tr .t s{text-decoration:none;background:linear-gradient(var(--sea),var(--sea)) no-repeat 0 58%/0% 1.5px}
+[dir=rtl] .tr .t s{background-position:100% 58%}
+.tr .u{grid-column:4/7;font-family:var(--serif);font-size:clamp(24px,2.2vw,32px);line-height:1.15}
+.tr.hd .t,.tr.hd .u{font:12px 'JetBrains Mono',monospace;color:var(--mute)}.tr.hd .u{color:var(--sea)}
+@media(max-width:820px){.tr .k2,.tr .t,.tr .u{grid-column:1/-1}.tr.hd{display:none}}
+</style>
+<section class="sec diff" id="diff"><div class="wrap">
+<div class="sec-h"><h2 class="rise has-node"><span class="node" data-node></span>Others send a spreadsheet. <span class="b">We show you the house.</span></h2></div>
+<div class="tbl"><div class="tr hd"><span class="k2"></span><span class="t">others</span><span class="u" dir="ltr">kept.</span></div><div class="tr"><span class="k2 mono">response time</span><span class="t"><s>Whenever they can</s></span><span class="u">On it in 30 min to 1 hour.</span></div><div class="tr"><span class="k2 mono">your numbers</span><span class="t"><s>A spreadsheet at month end</s></span><span class="u">Live, with every receipt.</span></div><div class="tr"><span class="k2 mono">repairs</span><span class="t"><s>“It’s fixed”</s></span><span class="u">Photos before and after.</span></div><div class="tr"><span class="k2 mono">power bill</span><span class="t"><s>AC on, doors open</s></span><span class="u">Sensors turn AC and lights off.</span></div><div class="tr"><span class="k2 mono">internet</span><span class="t"><s>Wi-Fi complaints</s></span><span class="u">Set up by our own technicians.</span></div><div class="tr"><span class="k2 mono">security</span><span class="t"><s>Hoping for the best</s></span><span class="u">Cameras on the gate.</span></div><div class="tr"><span class="k2 mono">check-in</span><span class="t"><s>Keys and codes in a chat</s></span><span class="u">A code per guest, on arrival day.</span></div></div>
+</div></section>
+
+<style>
+.kit-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center}
+.kit-l{grid-column:1/4}
+.k{border-top:1px solid var(--line);padding:24px 0}
+.k .mono{color:var(--sea)}
+.k h3{margin:8px 0 6px;font-size:clamp(28px,2.6vw,38px);line-height:1.05}
+.k p{margin:0;color:var(--mute)}
+.kit .art{grid-column:4/7;padding-inline-start:clamp(20px,4vw,60px);margin:0}
+.art .wave{animation:wifi 2.4s ease-out infinite}
+.art .w1{animation-delay:.3s}.art .w2{animation-delay:.6s}.art .w3{animation-delay:.9s}
+@keyframes wifi{0%,100%{opacity:.15}40%{opacity:1}}
+.art .blink{animation:blink 1.6s infinite}
+@media(max-width:820px){.kit-l,.kit .art{grid-column:1/-1;padding:0}.kit .art{order:-1;margin-bottom:24px}}
+</style>
+<section class="sec kit dark" id="kit"><div class="wrap">
+<div class="sec-h"><h2 class="rise has-node"><span class="node" data-node></span>The house kit.</h2><span class="mono">in every villa · [cost and conditions]</span></div>
+<div class="kit-grid">
+<div class="kit-l"><div class="k"><span class="mono">energy saving.</span><h3>AC and lights turn off when no one is home.</h3><p>Presence sensors, a lower power bill.</p></div><div class="k"><span class="mono">internet.</span><h3>Wi-Fi to the pool.</h3><p>Technicians who know the area, connections done right.</p></div><div class="k"><span class="mono">cameras.</span><h3>Eyes on the gate.</h3><p>Outside only, disclosed to guests.</p></div></div>
+<figure class="art pic"><img src="img/villa-3.jpg" alt="" loading="lazy"></figure>
+</div>
+</div></section>
+
+<style>
+.villas{background:var(--deep);color:#E6EEEC;z-index:3}
+.villas .mono{color:#9FB2B4}
+.v-ctl{display:flex;align-items:center;gap:12px}
+.v-ctl button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(230,238,236,.35);background:none;color:#fff;font-size:18px;cursor:pointer}
+.v-ctl button:hover{background:#fff;color:var(--deep)}
+[dir=rtl] .v-ctl .ar{transform:scaleX(-1)}
+.track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:0}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.photo{grid-column:1/5;aspect-ratio:16/10;position:relative;overflow:hidden;border-radius:2px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;background:#2F4A4F}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.slide.vis .photo img{transform:scale(1)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,20,24,.65),rgba(6,20,24,0) 45%)}
+.photo b,.photo .area{position:relative;z-index:1}
+.photo b{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4vw,64px);color:#fff}
+.photo .area{color:rgba(255,255,255,.8)!important}
+.photo .cap{top:12px;bottom:auto}
+blockquote{grid-column:5/7;margin:0;display:flex;flex-direction:column;justify-content:space-between;border-top:1px solid rgba(230,238,236,.3);padding-top:24px}
+.qm{font-family:var(--serif);font-size:96px;line-height:.6;color:var(--aqua)}
+blockquote p{font-family:var(--serif);font-size:clamp(24px,2.2vw,32px);line-height:1.2;margin:16px 0}
+blockquote footer{display:grid;gap:4px;font-size:15px}
+.dotsr{display:flex;gap:8px;margin-top:28px}
+.dotb{width:28px;height:28px;border:0;background:none;cursor:pointer;padding:0;position:relative}
+.dotb::after{content:"";position:absolute;left:4px;right:4px;top:13px;height:2px;background:rgba(230,238,236,.3);transition:background .3s}
+.dotb.on::after{background:var(--aqua)}
+@media(max-width:820px){.photo,blockquote{grid-column:1/-1}}
+</style>
+<section class="sec villas" id="villas" hidden><div class="wrap">
+<div class="sec-h"><div><span class="mono">villas we keep.</span><h2 class="rise has-node" style="margin-top:14px"><span class="node" data-node style="border-color:var(--aqua);background:var(--deep)"></span>Who we work with.</h2></div>
+<div class="v-ctl"><span class="mono vc" dir="ltr" aria-live="polite">01 / 03</span><button class="prev" aria-label="Previous villa"><span class="ar">←</span></button><button class="next" aria-label="Next villa"><span class="ar">→</span></button></div></div>
+<ul class="track" aria-roledescription="carousel"><li class="slide" aria-roledescription="slide" aria-label="Villa 1"><div class="photo"><img src="img/villa-1.jpg" alt="" loading="lazy" onerror="this.remove()"><b dir="ltr">[Villa 1]</b><span class="mono area">Santa Teresa</span></div><blockquote><span class="qm" aria-hidden="true">“</span><p>“[Owner testimonial: one or two sentences, with their permission.]”</p><footer><b>[Owner name] · [country]</b><span class="mono">[Villa 1] · Santa Teresa</span></footer></blockquote></li><li class="slide" aria-roledescription="slide" aria-label="Villa 2"><div class="photo"><img src="img/villa-2.jpg" alt="" loading="lazy" onerror="this.remove()"><b dir="ltr">[Villa 2]</b><span class="mono area">Playa Carmen</span></div><blockquote><span class="qm" aria-hidden="true">“</span><p>“[Owner testimonial: one or two sentences, with their permission.]”</p><footer><b>[Owner name] · [country]</b><span class="mono">[Villa 2] · Playa Carmen</span></footer></blockquote></li><li class="slide" aria-roledescription="slide" aria-label="Villa 3"><div class="photo"><img src="img/villa-3.jpg" alt="" loading="lazy" onerror="this.remove()"><b dir="ltr">[Villa 3]</b><span class="mono area">Mal País</span></div><blockquote><span class="qm" aria-hidden="true">“</span><p>“[Owner testimonial: one or two sentences, with their permission.]”</p><footer><b>[Owner name] · [country]</b><span class="mono">[Villa 3] · Mal País</span></footer></blockquote></li></ul>
+<div class="dotsr"><button class="dotb on" aria-label="Villa 1"></button><button class="dotb" aria-label="Villa 2"></button><button class="dotb" aria-label="Villa 3"></button></div>
+</div></section>
+
+<style>
+.inc{padding:clamp(90px,10vw,140px) 0}
+.inc ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.inc li{border:1px solid var(--ink);border-radius:999px;padding:10px 20px;font-size:16px;background:var(--bg);transition:background .3s,color .3s}
+.inc li:hover{background:var(--ink);color:#fff}
+</style>
+<section class="inc"><div class="wrap"><span class="mono">included.</span><ul><li>Guest messaging</li><li>Pricing &amp; calendar</li><li>Direct bookings</li><li>Cleaning &amp; laundry</li><li>Garden &amp; pool</li><li>Repairs</li><li>Utility bills</li><li>Monthly statement</li></ul></div></section>
+
+<style>
+.contact{border-top:1px solid var(--line)}
+.c-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;align-items:start}
+.c-l{grid-column:1/5}
+.lead-wa{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.wa-ic{width:60px;height:60px;border-radius:50%;background:var(--ink);color:#fff;display:inline-grid;place-items:center;transition:background .3s,color .3s,box-shadow .3s}
+.wa-ic svg{width:28px;height:28px}
+.wa-ic:hover{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.c-l h2{font-size:clamp(52px,7vw,116px)}
+.c-l p{margin:24px 0 18px;font-size:18px;color:var(--mute)}
+.wa-box{grid-column:4/7;display:grid;gap:22px;align-content:center;justify-items:start;padding-top:20px}
+.wa-btn{min-height:64px;padding:0 30px 0 24px;font-size:18px;background:var(--ink);color:#fff;gap:14px}.wa-btn:hover{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.wa-btn::after{content:none}.wa-btn svg{width:24px;height:24px}
+.wa-num{font-family:var(--serif);font-size:clamp(34px,4vw,60px);text-decoration:none;line-height:1}.wa-num:hover{color:var(--sea)}
+label{display:grid;gap:6px;font:12px 'JetBrains Mono',monospace;color:var(--mute)}
+input,select{font:16px var(--sans);color:var(--ink);background:var(--card);border:0;border-bottom:1px solid var(--ink);padding:12px 4px;min-height:48px;border-radius:0}
+input:focus,select:focus{outline:none;border-bottom:2px solid var(--sea)}
+.err{color:#A23B2A;font-size:12px;min-height:1em}
+form .btn{grid-column:1/-1;justify-self:start;margin-top:8px}
+form .note{grid-column:1/-1}
+.hp{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%);pointer-events:none}
+@media(max-width:900px){.c-l,.wa-box{grid-column:1/-1}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section class="sec contact" id="contact"><div class="wrap c-grid">
+<div class="c-l"><h2 class="rise has-node"><span class="node" data-node></span>Tell us about your villa.</h2><p class="lead-wa">A person replies, not a bot.<a class="wa-ic" href="https://wa.me/50672502807" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 20.4l1.2-4.1A8.6 8.6 0 1 1 8 19.3l-4.4 1.1Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M9 7.6c.3-.3.8-.3 1 .1l.8 1.7c.1.3 0 .6-.2.8l-.5.5a6.2 6.2 0 0 0 3.2 3.2l.5-.5c.2-.2.5-.3.8-.2l1.7.8c.4.2.4.7.1 1l-.6.6c-.6.6-1.6.8-2.5.4A10 10 0 0 1 8 10.7c-.4-.9-.2-1.9.4-2.5l.6-.6Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></a></p></div>
+
+</div></section>
+</main>
+
+<style>
+.foot{position:relative;z-index:1;background:var(--deep);color:#E6EEEC;padding:90px 0 28px;overflow:hidden}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cols div{display:grid;gap:8px;align-content:start}
+.cols .h{font:12px 'JetBrains Mono',monospace;color:var(--aqua);margin-bottom:6px}
+.cols a{text-decoration:none;color:#C8D6D5}.cols a:hover{color:#fff}
+.giant{display:flex;justify-content:space-between;font-family:'Instrument Serif',serif;font-size:clamp(130px,31vw,520px);line-height:.8;margin-top:80px}
+.giant span{display:inline-block}.giant .d{color:var(--aqua)}
+.bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding-top:18px;border-top:1px solid rgba(230,238,236,.15)}
+.foot .mono{color:#8FA5A8}
+@media(max-width:700px){.cols{grid-template-columns:1fr 1fr}}
+</style>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><span class="h">site.</span><a href="#how">how it works.</a><a href="#diff">the difference.</a><a href="#tech">technology.</a><a href="#villas" hidden>villas.</a></div>
+<div><span class="h">santa teresa, costa rica.</span><a href="#top">back to top.</a></div>
+</div>
+<div class="giant" dir="ltr" role="img" aria-label="kept."><span aria-hidden="true">k</span><span aria-hidden="true">e</span><span aria-hidden="true">p</span><span aria-hidden="true">t</span><span class="d" aria-hidden="true">.</span></div>
+<div class="bottom mono"><span dir="ltr">© 2026 kept. · your home, kept. your rental, run.</span><span>privacy. terms.</span></div>
+</div></footer>
+
+<style>
+.alt{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:30;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(11,38,48,.92);backdrop-filter:blur(8px);font:13px Inter,sans-serif;direction:ltr}
+.alt a{color:#cfdcdc;text-decoration:none;padding:8px 14px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
+.alt a[aria-current]{background:#F2F4F3;color:#0D1A1E}
+@media(max-width:600px){.alt a:not([aria-current]):not(:first-child){display:none}}
+</style>
+<nav class="alt" aria-label="Alternativas"><a href="index.html">todas</a><a href="a.html">A · monocromo</a><a href="b.html">B · tierra</a><a href="c-en.html" aria-current="page">C · océano</a></nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rtl=document.dir==='rtl';
+const ERR={"name": "Please tell us your name.", "contact": "Add an email or a WhatsApp number.", "contactInvalid": "That doesn’t look like an email or a phone number.", "rooms": "Enter a number of bedrooms, 1 or more."};
+
+// app tabs
+const lis=document.querySelectorAll('.tabs li'),segs=document.querySelectorAll('.seg span'),panes=document.querySelectorAll('.pane');
+let cur=0;
+const show=i=>{if(i===cur)return;cur=i;
+ [lis,segs,panes].forEach(g=>g.forEach((n,j)=>n.classList.toggle('on',j===i)));
+ document.querySelector('.cn').textContent=(i+1)+' / 3';
+ if(window.gsap&&!reduce)gsap.from(panes[i].children,{opacity:0,y:14,stagger:.06,duration:.5,ease:'power2.out'});};
+lis.forEach((l,i)=>l.addEventListener('click',()=>show(i)));
+
+// villas carousel
+const track=document.querySelector('.track'),slides=[...track.children],dts=document.querySelectorAll('.dotb'),vc=document.querySelector('.vc');
+let vi=0;
+const go=i=>{vi=(i+slides.length)%slides.length;slides[vi].scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest',inline:'start'})};
+const mark=()=>{const w=track.clientWidth;const i=Math.round(Math.abs(track.scrollLeft)/w);vi=i;slides.forEach((s,j)=>s.classList.toggle('vis',j===i));dts.forEach((d,j)=>d.classList.toggle('on',j===i));vc.textContent=String(i+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0')};
+track.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});
+document.querySelector('.prev').onclick=()=>go(vi-1);document.querySelector('.next').onclick=()=>go(vi+1);
+dts.forEach((d,j)=>d.onclick=()=>go(j));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(vi+(rtl?-1:1));if(e.key==='ArrowLeft')go(vi+(rtl?1:-1))});
+track.tabIndex=0;mark();
+
+// header gets a background once the hero is behind
+const top=document.querySelector('.top'),hero=document.querySelector('.hero');
+const hdr=()=>top.classList.toggle('solid',hero.getBoundingClientRect().bottom<80);
+addEventListener('scroll',hdr,{passive:true});hdr();
+
+// thread: a rail along the inline-start gutter through every heading's node; a dot leads the line
+const main=document.querySelector('main'),svg=document.querySelector('.thread'),trail=svg.querySelector('.trail'),ink=svg.querySelector('.ink'),head=svg.querySelector('.head');
+let nodes=[],L=1,marks=[];
+const lenAtY=y=>{let lo=0,hi=L;for(let k=0;k<22;k++){const m=(lo+hi)/2;ink.getPointAtLength(m).y<y?lo=m:hi=m}return hi};
+const layout=()=>{nodes=[...document.querySelectorAll('[data-node]')].filter(n=>n.offsetParent);const m=main.getBoundingClientRect();
+ svg.setAttribute('width',m.width);svg.setAttribute('height',main.scrollHeight);
+ const pts=nodes.map(n=>{const r=n.getBoundingClientRect();return[r.left-m.left+r.width/2,r.top-m.top+r.height/2]});
+ const xs=pts.map(p=>p[0]),x=rtl?Math.max(...xs):Math.min(...xs);
+ let d=`M${x} 0`;
+ pts.forEach(([px,py])=>{d+=Math.abs(px-x)>1?` L${x} ${py-40} C${x} ${py-10} ${px} ${py-10} ${px} ${py}`:` L${x} ${py}`});
+ trail.setAttribute('d',d);ink.setAttribute('d',d);L=ink.getTotalLength();
+ marks=pts.map(p=>lenAtY(p[1]-1));ink.style.strokeDasharray=L;};
+const paint=len=>{len=Math.max(0,Math.min(L,len));const pt=ink.getPointAtLength(len);ink.style.strokeDashoffset=L-len;head.setAttribute('cx',pt.x);head.setAttribute('cy',pt.y);nodes.forEach((n,i)=>n.classList.toggle('lit',len>=marks[i]-2))};
+
+if(!reduce&&window.gsap){
+gsap.registerPlugin(ScrollTrigger);
+const lenis=new Lenis({lerp:.075});
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const h=a.getAttribute('href');if(h.length<2)return;e.preventDefault();lenis.scrollTo(h==='#top'?0:h,{offset:-70,duration:1.6})}));
+
+const words=el=>{el.innerHTML=el.innerHTML.replace(/(<span class="node[^>]*><\/span>)|(<\/?span[^>]*>)|([^\s<]+)/g,(m,n,t,w)=>n||t||`<span class="w"><span>${w}</span></span>`);return el.querySelectorAll('.w>span')};
+
+// hero: the photo opens from a frame and settles, the title rises
+gsap.fromTo('.hero .art',{clipPath:'inset(12% 9% 12% 9%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.8,ease:'expo.inOut'});
+gsap.fromTo('.hero .art img',{scale:1.28},{scale:1.06,duration:2.6,ease:'expo.out'});
+document.querySelectorAll('.hero .ln').forEach(words);
+gsap.from('.hero h1 .w>span',{yPercent:110,duration:1.3,ease:'expo.out',stagger:.06,delay:.7});
+gsap.from('.hero .lead,.hero .ctas,.fast,.hero-in>.mono',{opacity:0,y:18,duration:1,stagger:.08,delay:1.1});
+const hs={trigger:'.hero',start:'top top',end:'bottom top',scrub:true};
+gsap.to('.hero .art img',{yPercent:10,ease:'none',scrollTrigger:hs});
+gsap.to('.hero-in',{y:-80,opacity:.2,ease:'none',scrollTrigger:hs});
+
+document.querySelectorAll('.rise').forEach(h=>gsap.from(words(h),{yPercent:110,duration:1.1,ease:'expo.out',stagger:.04,scrollTrigger:{trigger:h,start:'top 85%'}}));
+ScrollTrigger.matchMedia({'(min-width: 821px)':()=>{const cards=gsap.utils.toArray('.ca');cards.forEach((c,i)=>{if(i<cards.length-1)gsap.to(c,{scale:.94,ease:'none',scrollTrigger:{trigger:cards[i+1],start:'top bottom',end:'top 160px',scrub:true}})})}});
+gsap.from('.ca h3',{yPercent:40,opacity:0,stagger:.15,duration:1,ease:'expo.out',scrollTrigger:{trigger:'.steps',start:'top 75%'}});
+document.querySelectorAll('.pic').forEach(f=>{gsap.fromTo(f,{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:f,start:'top 80%'}});
+ gsap.fromTo(f.querySelector('img'),{yPercent:-5,scale:1.12},{yPercent:5,scale:1.02,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:true}})});
+gsap.from('.k',{opacity:0,y:30,stagger:.12,duration:.9,ease:'expo.out',scrollTrigger:{trigger:'.kit-l',start:'top 80%'}});
+gsap.from('.ai,.demo,.sc',{opacity:0,y:40,stagger:.1,duration:1,ease:'expo.out',scrollTrigger:{trigger:'.soft-grid',start:'top 80%'}});
+gsap.from('.fields div',{opacity:0,x:rtl?-24:24,stagger:.15,duration:.7,scrollTrigger:{trigger:'.fields',start:'top 85%'}});
+gsap.from('.inc li',{opacity:0,y:20,stagger:.05,duration:.6,scrollTrigger:{trigger:'.inc ul',start:'top 85%'}});
+document.querySelectorAll('.tr').forEach(r=>{const s=r.querySelector('s');if(s)gsap.to(s,{backgroundSize:'100% 1.5px',ease:'none',scrollTrigger:{trigger:r,start:'top 88%',end:'top 60%',scrub:true}})});
+gsap.from('.giant span',{yPercent:100,stagger:.06,ease:'none',scrollTrigger:{trigger:'.giant',start:'top bottom',end:'bottom bottom',scrub:true}});
+
+// owner app: pinned; each tab fills its bar, then the next starts
+ScrollTrigger.matchMedia({'(min-width: 901px)':()=>{
+ const bars=document.querySelectorAll('.tabs .bar i');
+ ScrollTrigger.create({trigger:'.app-pin',start:'top top',end:'+=900',pin:true,onUpdate:s=>{const p=s.progress*3,i=Math.min(2,Math.floor(p));show(i);bars.forEach((b,j)=>b.style.width=(j<i?100:j===i?Math.min(1,p-i)*100:0)+'%')}});
+}});
+
+// thread: the dot stays at 55% of the screen; the line is drawn up to it
+const tp={len:0};
+const target=()=>lenAtY(innerHeight*.55-main.getBoundingClientRect().top);
+lenis.on('scroll',()=>gsap.to(tp,{len:target(),duration:.5,ease:'power2.out',overwrite:true,onUpdate:()=>paint(tp.len)}));
+ScrollTrigger.addEventListener('refresh',()=>{layout();tp.len=target();paint(tp.len)});
+addEventListener('load',()=>ScrollTrigger.refresh());
+document.fonts&&document.fonts.ready.then(()=>ScrollTrigger.refresh());
+layout();paint(0);
+}else{layout();paint(L);}
+}
+</script>
+</body>
+</html>
