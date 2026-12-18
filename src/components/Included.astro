@@ -1,0 +1,16 @@
+---
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { included } = t(Astro.props.locale);
+---
+
+<section class="inc">
+  <div class="wrap">
+    <span class="mono">{included.label}</span>
+    <ul>{included.items.map((item) => <li>{item}</li>)}</ul>
+  </div>
+</section>

@@ -1,0 +1,34 @@
+---
+import { languageLabels, locales, path, t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { nav } = t(locale);
+---
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" dir="ltr" aria-label="kept."><i aria-hidden="true"></i>kept.</a>
+    <nav aria-label={nav.label}>
+      <a href="#how">{nav.how}</a>
+      <a href="#diff">{nav.diff}</a>
+      <a href="#tech">{nav.tech}</a>
+      <a href="#villas" hidden>{nav.villas}</a>
+    </nav>
+    <div class="tr-r">
+      <div class="langs" role="group" aria-label={nav.languages}>
+        {
+          locales.map((l) => (
+            <a href={path(l)} lang={l} hreflang={l} aria-current={l === locale ? 'page' : undefined}>
+              {languageLabels[l]}
+            </a>
+          ))
+        }
+      </div>
+      <a class="btn" href="#contact">{nav.cta}</a>
+    </div>
+  </div>
+</header>

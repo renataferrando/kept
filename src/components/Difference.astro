@@ -1,0 +1,31 @@
+---
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { diff } = t(Astro.props.locale);
+---
+
+<section class="sec diff" id="diff">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="rise has-node"><span class="node" data-node></span>{diff.title} <span class="b">{diff.titleAccent}</span></h2>
+    </div>
+    <div class="tbl">
+      <div class="tr hd"><span class="k2"></span><span class="t">{diff.others}</span><span class="u" dir="ltr">kept.</span></div>
+      {
+        diff.rows.map((row) => (
+          <div class="tr">
+            <span class="k2 mono">{row.key}</span>
+            <span class="t">
+              <s>{row.them}</s>
+            </span>
+            <span class="u">{row.us}</span>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

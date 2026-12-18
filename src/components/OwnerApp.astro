@@ -1,0 +1,62 @@
+---
+import { t, whatsapp, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { app } = t(Astro.props.locale);
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<section class="app" aria-label={app.label}>
+  <div class="app-pin">
+    <div class="wrap app-grid">
+      <div class="app-l">
+        <span class="mono">{app.eyebrow} · <span class="cn" dir="ltr">1 / 3</span></span>
+        <h2 class="has-node"><span class="node" data-node></span>{app.title}</h2>
+        <ol class="tabs">
+          {
+            app.tabs.map((tab, i) => (
+              <li class:list={{ on: i === 0 }}>
+                <span class="mono" dir="ltr">{pad(i + 1)}</span>
+                <button type="button" aria-controls={`pane-${i}`} aria-pressed={i === 0 ? 'true' : 'false'}>
+                  {tab}
+                </button>
+                <span class="bar"><i></i></span>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+      <div class="app-r">
+        <a class="btn demo-wa" href={whatsapp.demo} target="_blank" rel="noopener">{app.demo}</a>
+        <div class="phone">
+          <div class="live">
+            <span class="mono">{app.phoneLabel}</span><span class="mono"><i></i>{app.live}</span>
+          </div>
+          <span>{app.balanceLabel}</span><strong dir="ltr">{app.balance}</strong>
+          <div class="seg" aria-hidden="true">
+            {app.segments.map((s, i) => <span class:list={{ on: i === 0 }}>{s}</span>)}
+          </div>
+          {
+            app.panes.map((rows, i) => (
+              <div class:list={['pane', { on: i === 0 }]} id={`pane-${i}`}>
+                {rows.map((r) => (
+                  <div class="r">
+                    <span>
+                      {r.title}
+                      <small>{r.sub}</small>
+                    </span>
+                    <em class={r.tone}>{r.tag}</em>
+                  </div>
+                ))}
+              </div>
+            ))
+          }
+          <span class="mono note">{app.note}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import coffee from '../assets/photos/coffee.jpg';
+import { dir, t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { tech } = t(locale);
+const [shop, line1, line2, total] = tech.receipt;
+---
+
+<section class="sec soft" id="tech">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="rise has-node"><span class="node" data-node></span>{tech.title}</h2>
+      <span class="mono">{tech.eyebrow}</span>
+    </div>
+    <div class="soft-grid">
+      <article class="ai">
+        <div><span class="mono" dir="ltr">{tech.aiTag}</span><h3>{tech.aiTitle}</h3></div>
+        <div class="rc" dir="ltr">
+          <div class="paper">{shop}<hr />{line1}<br />{line2}<hr /><b>{total}</b></div>
+          <div class="scan" aria-hidden="true"></div>
+          <div class="fields" dir={dir(locale)}>
+            {
+              tech.fields.map((f) => (
+                <div>
+                  <span>{f.label}</span>
+                  {f.value}
+                </div>
+              ))
+            }
+          </div>
+        </div>
+      </article>
+      <figure class="demo pic2"><Image src={coffee} alt="" widths={[480, 640, 800, 1000]} quality={70} sizes="(max-width: 900px) 100vw, 33vw" /></figure>
+      {
+        tech.cards.map((c) => (
+          <article class="sc">
+            <h3>{c.title}</h3>
+            <p class="mono">{c.text}</p>
+          </article>
+        ))
+      }
+      <p class="rule"><i></i>{tech.rule}</p>
+    </div>
+  </div>
+</section>

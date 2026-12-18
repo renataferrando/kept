@@ -1,0 +1,61 @@
+---
+// Hidden until there are real villas and owner testimonials to show (see README). Remove `hidden` here
+// and on the "villas" links in Header.astro and Footer.astro to publish it.
+import { Image } from 'astro:assets';
+import villa1 from '../assets/photos/villa-1.jpg';
+import villa2 from '../assets/photos/villa-2.jpg';
+import villa3 from '../assets/photos/villa-3.jpg';
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { villas } = t(Astro.props.locale);
+const photos = [villa1, villa2, villa3];
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<section class="sec villas" id="villas" hidden>
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <span class="mono">{villas.eyebrow}</span>
+        <h2 class="rise has-node"><span class="node" data-node></span>{villas.title}</h2>
+      </div>
+      <div class="v-ctl">
+        <span class="mono vc" dir="ltr" aria-live="polite">01 / {pad(villas.slides.length)}</span>
+        <button type="button" class="prev" aria-label={villas.prev}><span class="ar" aria-hidden="true">←</span></button>
+        <button type="button" class="next" aria-label={villas.next}><span class="ar" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+    <ul class="track" aria-roledescription="carousel" tabindex="0">
+      {
+        villas.slides.map((slide, i) => (
+          <li class="slide" aria-roledescription="slide" aria-label={`${villas.slideLabel} ${i + 1}`}>
+            <div class="photo">
+              <Image src={photos[i]} alt="" widths={[640, 960, 1400]} quality={70} sizes="(max-width: 820px) 100vw, 66vw" />
+              <b dir="ltr">{slide.name}</b>
+              <span class="mono area">{slide.area}</span>
+            </div>
+            <blockquote>
+              <span class="qm" aria-hidden="true">“</span>
+              <p>{slide.quote}</p>
+              <footer>
+                <b>{slide.author}</b>
+                <span class="mono">{slide.place}</span>
+              </footer>
+            </blockquote>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="dotsr">
+      {
+        villas.slides.map((_, i) => (
+          <button type="button" class:list={['dotb', { on: i === 0 }]} aria-label={`${villas.slideLabel} ${i + 1}`} />
+        ))
+      }
+    </div>
+  </div>
+</section>

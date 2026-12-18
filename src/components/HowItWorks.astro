@@ -1,0 +1,41 @@
+---
+import { Image } from 'astro:assets';
+import gate from '../assets/photos/gate.jpg';
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { how } = t(Astro.props.locale);
+const total = String(how.steps.length).padStart(2, '0');
+---
+
+<section class="sec how dark" id="how">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="rise has-node"><span class="node" data-node></span>{how.title}</h2></div>
+    <div class="how-grid">
+      <ol class="steps">
+        {
+          how.steps.map((step, i) => (
+            <li class="ca">
+              <div class="ca-top">
+                <span class="mono" dir="ltr">
+                  {String(i + 1).padStart(2, '0')} / {total}
+                </span>
+                <span class="big" dir="ltr" aria-hidden="true">
+                  {i + 1}
+                </span>
+              </div>
+              <div>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+      <figure class="art pic"><Image src={gate} alt="" widths={[480, 640, 800, 1024]} quality={70} sizes="(max-width: 820px) 100vw, 45vw" /></figure>
+    </div>
+  </div>
+</section>
