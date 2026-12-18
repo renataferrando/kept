@@ -1,0 +1,6 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  // Config files run in Node, whose types aren't installed.
+  "exclude": ["dist", "design", "astro.config.mjs", "playwright.config.ts"]
+}

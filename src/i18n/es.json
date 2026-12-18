@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "title": "kept. — gestión de villas · santa teresa, costa rica."
+  },
+  "nav": {
+    "label": "Principal",
+    "how": "cómo funciona.",
+    "diff": "la diferencia.",
+    "tech": "tecnología.",
+    "villas": "villas.",
+    "languages": "Idioma",
+    "cta": "pedir propuesta."
+  },
+  "hero": {
+    "eyebrow": "gestión de villas · santa teresa, costa rica.",
+    "line1": "Su casa, cuidada.",
+    "line2": "Su rental, funcionando.",
+    "lead": "Airbnb y reservas directas, con tecnología propia. Usted lo ve todo, en vivo, desde el teléfono.",
+    "cta": "pedir propuesta.",
+    "techLink": "ver la tecnología.",
+    "fast": "¿Algo falla? Intervenimos en 30 min a 1 hora."
+  },
+  "app": {
+    "label": "App del dueño",
+    "eyebrow": "villa mareas · app del dueño",
+    "title": "Usted lo ve todo, en vivo, desde el teléfono.",
+    "tabs": [
+      "En vivo",
+      "Trabajos",
+      "Casa"
+    ],
+    "demo": "pedir una demo.",
+    "phoneLabel": "villa mareas · app del dueño",
+    "live": "en vivo",
+    "balanceLabel": "Para el dueño · este mes",
+    "balance": "$11,860",
+    "segments": [
+      "en vivo",
+      "trabajos",
+      "casa"
+    ],
+    "panes": [
+      [
+        {
+          "title": "Reserva · 6 noches",
+          "sub": "Airbnb · pago $3,480",
+          "tag": "ingreso",
+          "tone": "ok"
+        },
+        {
+          "title": "Ferretería · ₡38.500",
+          "sub": "Recibo leído por IA",
+          "tag": "conciliado",
+          "tone": "ok"
+        },
+        {
+          "title": "Limpieza entre huéspedes",
+          "sub": "Fichado en la casa · 3 h",
+          "tag": "hecho",
+          "tone": "neutral"
+        },
+        {
+          "title": "Estado del banco · nov",
+          "sub": "Revisado línea por línea",
+          "tag": "cuadrado",
+          "tone": "ok"
+        }
+      ],
+      [
+        {
+          "title": "Motor del portón",
+          "sub": "Presupuesto $180",
+          "tag": "su ok",
+          "tone": "warn"
+        },
+        {
+          "title": "Bomba de piscina nueva",
+          "sub": "$640 · fotos antes y después",
+          "tag": "cerrado",
+          "tone": "neutral"
+        },
+        {
+          "title": "Sensor de presencia · cuarto principal",
+          "sub": "Aire y luces",
+          "tag": "cerrado",
+          "tone": "neutral"
+        },
+        {
+          "title": "Inspección semanal",
+          "sub": "23 puntos · 12 fotos",
+          "tag": "hecho",
+          "tone": "neutral"
+        }
+      ],
+      [
+        {
+          "title": "Aire y luces · cuarto principal",
+          "sub": "Apagados: no hay nadie",
+          "tag": "ahorro",
+          "tone": "warn"
+        },
+        {
+          "title": "Internet",
+          "sub": "Señal revisada en cada cuarto",
+          "tag": "en línea",
+          "tone": "ok"
+        },
+        {
+          "title": "Cámaras · 4 exteriores",
+          "sub": "Portón, entrada, piscina, sendero",
+          "tag": "en línea",
+          "tone": "ok"
+        },
+        {
+          "title": "Guía del huésped",
+          "sub": "Abierta · check-in 15:00",
+          "tag": "activa",
+          "tone": "ok"
+        }
+      ]
+    ],
+    "note": "demo · villa ficticia, cifras de ejemplo."
+  },
+  "tech": {
+    "title": "El papeleo se hace solo.",
+    "eyebrow": "propTrack · hecho en santa teresa.",
+    "aiTag": "AI.",
+    "aiTitle": "La IA lee cada recibo.",
+    "receipt": [
+      "FERRETERÍA PLAYA",
+      "2 × VALV PVC 1/2 ...... 19.250",
+      "TEFLÓN .................. 1.500",
+      "TOTAL ₡ 38.500"
+    ],
+    "fields": [
+      {
+        "label": "comercio",
+        "value": "Ferretería Playa"
+      },
+      {
+        "label": "monto",
+        "value": "₡38.500"
+      },
+      {
+        "label": "categoría",
+        "value": "Piscina"
+      },
+      {
+        "label": "banco",
+        "value": "conciliado ✓"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Cuadrado con el banco.",
+        "text": "línea por línea, cada mes."
+      },
+      {
+        "title": "Trabajos con fotos.",
+        "text": "antes, durante, después."
+      },
+      {
+        "title": "Una guía por huésped.",
+        "text": "en su idioma, con su PIN."
+      }
+    ],
+    "rule": "La IA hace el papeleo. Una persona lo aprueba."
+  },
+  "how": {
+    "title": "Cómo funciona.",
+    "steps": [
+      {
+        "title": "Visitamos.",
+        "text": "Propuesta por escrito."
+      },
+      {
+        "title": "Preparamos.",
+        "text": "Kit, fotos, anuncio, guía."
+      },
+      {
+        "title": "Gestionamos.",
+        "text": "Huéspedes, equipo, mantenimiento."
+      },
+      {
+        "title": "Usted mira.",
+        "text": "App en vivo, estado mensual."
+      }
+    ]
+  },
+  "diff": {
+    "title": "Otros le mandan una hoja de cálculo.",
+    "titleAccent": "Nosotros le mostramos la casa.",
+    "others": "otros",
+    "rows": [
+      {
+        "key": "tiempo de respuesta",
+        "them": "Cuando pueden",
+        "us": "Intervenimos en 30 min a 1 hora."
+      },
+      {
+        "key": "sus números",
+        "them": "Una hoja de cálculo a fin de mes",
+        "us": "En vivo, con cada recibo."
+      },
+      {
+        "key": "reparaciones",
+        "them": "“Ya quedó”",
+        "us": "Fotos de antes y después."
+      },
+      {
+        "key": "la luz",
+        "them": "Aire encendido, puertas abiertas",
+        "us": "Sensores que apagan aire y luces."
+      },
+      {
+        "key": "internet",
+        "them": "Quejas por el Wi-Fi",
+        "us": "Instalado por nuestros técnicos."
+      },
+      {
+        "key": "seguridad",
+        "them": "Esperar que todo esté bien",
+        "us": "Cámaras en el portón."
+      },
+      {
+        "key": "check-in",
+        "them": "Llaves y códigos por chat",
+        "us": "Un código por huésped, el día de llegada."
+      }
+    ]
+  },
+  "kit": {
+    "title": "El kit de la casa.",
+    "eyebrow": "en cada villa · [costo y condiciones]",
+    "items": [
+      {
+        "tag": "ahorro de energía.",
+        "title": "El aire y las luces se apagan cuando no hay nadie.",
+        "text": "Sensores de presencia, una factura de luz más baja."
+      },
+      {
+        "tag": "internet.",
+        "title": "Wi-Fi hasta la piscina.",
+        "text": "Técnicos que conocen la zona, conexiones bien hechas."
+      },
+      {
+        "tag": "cámaras.",
+        "title": "Ojos en el portón.",
+        "text": "Solo afuera, avisadas al huésped."
+      }
+    ]
+  },
+  "villas": {
+    "eyebrow": "villas que cuidamos.",
+    "title": "Con quiénes trabajamos.",
+    "prev": "Villa anterior",
+    "next": "Villa siguiente",
+    "slideLabel": "Villa",
+    "slides": [
+      {
+        "name": "[Villa 1]",
+        "area": "Santa Teresa",
+        "quote": "“[Testimonio del dueño: una o dos frases, con su permiso.]”",
+        "author": "[Nombre del dueño] · [país]",
+        "place": "[Villa 1] · Santa Teresa"
+      },
+      {
+        "name": "[Villa 2]",
+        "area": "Playa Carmen",
+        "quote": "“[Testimonio del dueño: una o dos frases, con su permiso.]”",
+        "author": "[Nombre del dueño] · [país]",
+        "place": "[Villa 2] · Playa Carmen"
+      },
+      {
+        "name": "[Villa 3]",
+        "area": "Mal País",
+        "quote": "“[Testimonio del dueño: una o dos frases, con su permiso.]”",
+        "author": "[Nombre del dueño] · [país]",
+        "place": "[Villa 3] · Mal País"
+      }
+    ]
+  },
+  "included": {
+    "label": "incluido.",
+    "items": [
+      "Mensajes a huéspedes",
+      "Precios y calendario",
+      "Reservas directas",
+      "Limpieza y lavandería",
+      "Jardín y piscina",
+      "Reparaciones",
+      "Servicios públicos",
+      "Estado de cuenta mensual"
+    ]
+  },
+  "contact": {
+    "title": "Cuéntenos de su villa.",
+    "lead": "Le responde una persona, no un bot.",
+    "whatsapp": "Escríbanos por WhatsApp"
+  },
+  "footer": {
+    "site": "sitio.",
+    "place": "santa teresa, costa rica.",
+    "top": "volver arriba.",
+    "copyright": "© 2026 kept. · your home, kept. your rental, run.",
+    "legal": "privacidad. términos."
+  }
+}

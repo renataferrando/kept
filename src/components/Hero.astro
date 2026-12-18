@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import hero from '../assets/photos/hero.jpg';
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { hero: copy } = t(Astro.props.locale);
+---
+
+<section class="hero" id="top">
+  <div class="art">
+    <Image src={hero} alt="" widths={[480, 768, 1024, 1280, 1536]} quality={70} sizes="100vw" priority />
+  </div>
+  <div class="wrap hero-in">
+    <span class="mono">{copy.eyebrow}</span>
+    <h1><span class="ln">{copy.line1}</span><br /><span class="ln b">{copy.line2}</span></h1>
+    <p class="lead">{copy.lead}</p>
+    <div class="ctas">
+      <a class="btn" href="#contact">{copy.cta}</a>
+      <a class="link" href="#tech">{copy.techLink}</a>
+    </div>
+    <span class="fast">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <circle cx="8" cy="8" r="7" fill="none" stroke="#1D5C78" stroke-width="1.4"></circle>
+        <path class="hand" d="M8 8V3.5" stroke="#1D5C78" stroke-width="1.4" stroke-linecap="round"></path>
+      </svg>
+      {copy.fast}
+    </span>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+---
+import '../styles/fonts.css';
+import '../styles/global.css';
+
+
+import { dir, locales, path, t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = t(locale);
+// hreflang links need absolute URLs, so they're only output once `site` is set in astro.config.mjs.
+const site = Astro.site;
+---
+
+<!doctype html>
+<html lang={locale} dir={dir(locale)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{copy.meta.title}</title>
+    <meta name="description" content={copy.hero.lead} />
+    <meta name="theme-color" content="#0B2630" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {
+      site && [
+        <link rel="canonical" href={new URL(path(locale), site)} />,
+        ...locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l), site)} />),
+        <link rel="alternate" hreflang="x-default" href={new URL(path('en'), site)} />,
+      ]
+    }
+    <script is:inline>
+      // Scroll motion only runs without prefers-reduced-motion; the class lets CSS hold the hero's first frame until it starts.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

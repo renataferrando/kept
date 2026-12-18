@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "title": "kept. — villa management · santa teresa, costa rica."
+  },
+  "nav": {
+    "label": "Main",
+    "how": "how it works.",
+    "diff": "the difference.",
+    "tech": "technology.",
+    "villas": "villas.",
+    "languages": "Language",
+    "cta": "get a proposal."
+  },
+  "hero": {
+    "eyebrow": "villa management · santa teresa, costa rica.",
+    "line1": "Your home, kept.",
+    "line2": "Your rental, run.",
+    "lead": "Airbnb and direct bookings, run on our own tech. You watch it all, live, from your phone.",
+    "cta": "get a proposal.",
+    "techLink": "see the tech.",
+    "fast": "Something’s wrong? We’re on it in 30 min to 1 hour."
+  },
+  "app": {
+    "label": "Owner app",
+    "eyebrow": "villa mareas · owner app",
+    "title": "You watch it all, live, from your phone.",
+    "tabs": [
+      "Live",
+      "Jobs",
+      "House"
+    ],
+    "demo": "ask for a demo.",
+    "phoneLabel": "villa mareas · owner app",
+    "live": "live",
+    "balanceLabel": "To the owner · this month",
+    "balance": "$11,860",
+    "segments": [
+      "live",
+      "jobs",
+      "house"
+    ],
+    "panes": [
+      [
+        {
+          "title": "Booking · 6 nights",
+          "sub": "Airbnb · payout $3,480",
+          "tag": "income",
+          "tone": "ok"
+        },
+        {
+          "title": "Hardware store · ₡38,500",
+          "sub": "Receipt read by AI",
+          "tag": "matched",
+          "tone": "ok"
+        },
+        {
+          "title": "Cleaning between stays",
+          "sub": "Clocked in on site · 3 h",
+          "tag": "done",
+          "tone": "neutral"
+        },
+        {
+          "title": "Bank statement · Nov",
+          "sub": "Checked line by line",
+          "tag": "reconciled",
+          "tone": "ok"
+        }
+      ],
+      [
+        {
+          "title": "Gate motor service",
+          "sub": "Quote $180",
+          "tag": "your ok",
+          "tone": "warn"
+        },
+        {
+          "title": "Pool pump replaced",
+          "sub": "$640 · photos before and after",
+          "tag": "closed",
+          "tone": "neutral"
+        },
+        {
+          "title": "Presence sensor · main bedroom",
+          "sub": "AC and lights",
+          "tag": "closed",
+          "tone": "neutral"
+        },
+        {
+          "title": "Weekly inspection",
+          "sub": "23 points · 12 photos",
+          "tag": "done",
+          "tone": "neutral"
+        }
+      ],
+      [
+        {
+          "title": "AC + lights · main bedroom",
+          "sub": "Off: no one home",
+          "tag": "saving",
+          "tone": "warn"
+        },
+        {
+          "title": "Internet",
+          "sub": "Signal checked in every room",
+          "tag": "online",
+          "tone": "ok"
+        },
+        {
+          "title": "Cameras · 4 exterior",
+          "sub": "Gate, driveway, pool, path",
+          "tag": "online",
+          "tone": "ok"
+        },
+        {
+          "title": "Guest guide",
+          "sub": "Opened · check-in 15:00",
+          "tag": "live",
+          "tone": "ok"
+        }
+      ]
+    ],
+    "note": "demo · fictitious villa, sample figures."
+  },
+  "tech": {
+    "title": "The paperwork does itself.",
+    "eyebrow": "propTrack · built in santa teresa.",
+    "aiTag": "AI.",
+    "aiTitle": "AI reads every receipt.",
+    "receipt": [
+      "FERRETERÍA PLAYA",
+      "2 × VALV PVC 1/2 ...... 19.250",
+      "TEFLÓN .................. 1.500",
+      "TOTAL ₡ 38.500"
+    ],
+    "fields": [
+      {
+        "label": "shop",
+        "value": "Ferretería Playa"
+      },
+      {
+        "label": "amount",
+        "value": "₡38,500"
+      },
+      {
+        "label": "category",
+        "value": "Pool"
+      },
+      {
+        "label": "bank",
+        "value": "matched ✓"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Reconciled with the bank.",
+        "text": "line by line, every month."
+      },
+      {
+        "title": "Jobs with photos.",
+        "text": "before, during, after."
+      },
+      {
+        "title": "A guide per guest.",
+        "text": "their language, their own PIN."
+      }
+    ],
+    "rule": "AI does the paperwork. A person signs off."
+  },
+  "how": {
+    "title": "How it works.",
+    "steps": [
+      {
+        "title": "We visit.",
+        "text": "A written proposal."
+      },
+      {
+        "title": "We set up.",
+        "text": "Kit, photos, listing, guide."
+      },
+      {
+        "title": "We run it.",
+        "text": "Guests, team, upkeep."
+      },
+      {
+        "title": "You watch.",
+        "text": "Live app, monthly statement."
+      }
+    ]
+  },
+  "diff": {
+    "title": "Others send a spreadsheet.",
+    "titleAccent": "We show you the house.",
+    "others": "others",
+    "rows": [
+      {
+        "key": "response time",
+        "them": "Whenever they can",
+        "us": "On it in 30 min to 1 hour."
+      },
+      {
+        "key": "your numbers",
+        "them": "A spreadsheet at month end",
+        "us": "Live, with every receipt."
+      },
+      {
+        "key": "repairs",
+        "them": "“It’s fixed”",
+        "us": "Photos before and after."
+      },
+      {
+        "key": "power bill",
+        "them": "AC on, doors open",
+        "us": "Sensors turn AC and lights off."
+      },
+      {
+        "key": "internet",
+        "them": "Wi-Fi complaints",
+        "us": "Set up by our own technicians."
+      },
+      {
+        "key": "security",
+        "them": "Hoping for the best",
+        "us": "Cameras on the gate."
+      },
+      {
+        "key": "check-in",
+        "them": "Keys and codes in a chat",
+        "us": "A code per guest, on arrival day."
+      }
+    ]
+  },
+  "kit": {
+    "title": "The house kit.",
+    "eyebrow": "in every villa · [cost and conditions]",
+    "items": [
+      {
+        "tag": "energy saving.",
+        "title": "AC and lights turn off when no one is home.",
+        "text": "Presence sensors, a lower power bill."
+      },
+      {
+        "tag": "internet.",
+        "title": "Wi-Fi to the pool.",
+        "text": "Technicians who know the area, connections done right."
+      },
+      {
+        "tag": "cameras.",
+        "title": "Eyes on the gate.",
+        "text": "Outside only, disclosed to guests."
+      }
+    ]
+  },
+  "villas": {
+    "eyebrow": "villas we keep.",
+    "title": "Who we work with.",
+    "prev": "Previous villa",
+    "next": "Next villa",
+    "slideLabel": "Villa",
+    "slides": [
+      {
+        "name": "[Villa 1]",
+        "area": "Santa Teresa",
+        "quote": "“[Owner testimonial: one or two sentences, with their permission.]”",
+        "author": "[Owner name] · [country]",
+        "place": "[Villa 1] · Santa Teresa"
+      },
+      {
+        "name": "[Villa 2]",
+        "area": "Playa Carmen",
+        "quote": "“[Owner testimonial: one or two sentences, with their permission.]”",
+        "author": "[Owner name] · [country]",
+        "place": "[Villa 2] · Playa Carmen"
+      },
+      {
+        "name": "[Villa 3]",
+        "area": "Mal País",
+        "quote": "“[Owner testimonial: one or two sentences, with their permission.]”",
+        "author": "[Owner name] · [country]",
+        "place": "[Villa 3] · Mal País"
+      }
+    ]
+  },
+  "included": {
+    "label": "included.",
+    "items": [
+      "Guest messaging",
+      "Pricing & calendar",
+      "Direct bookings",
+      "Cleaning & laundry",
+      "Garden & pool",
+      "Repairs",
+      "Utility bills",
+      "Monthly statement"
+    ]
+  },
+  "contact": {
+    "title": "Tell us about your villa.",
+    "lead": "A person replies, not a bot.",
+    "whatsapp": "Message us on WhatsApp"
+  },
+  "footer": {
+    "site": "site.",
+    "place": "santa teresa, costa rica.",
+    "top": "back to top.",
+    "copyright": "© 2026 kept. · your home, kept. your rental, run.",
+    "legal": "privacy. terms."
+  }
+}

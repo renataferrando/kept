@@ -1,0 +1,31 @@
+---
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { footer, nav } = t(Astro.props.locale);
+---
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="h">{footer.site}</span>
+        <a href="#how">{nav.how}</a>
+        <a href="#diff">{nav.diff}</a>
+        <a href="#tech">{nav.tech}</a>
+        <a href="#villas" hidden>{nav.villas}</a>
+      </div>
+      <div><span class="h">{footer.place}</span><a href="#top">{footer.top}</a></div>
+    </div>
+    <div class="giant" dir="ltr" role="img" aria-label="kept.">
+      <span aria-hidden="true">k</span><span aria-hidden="true">e</span><span aria-hidden="true">p</span><span aria-hidden="true">t</span><span
+        class="d"
+        aria-hidden="true">.</span
+      >
+    </div>
+    <div class="bottom mono"><span dir="ltr">{footer.copyright}</span><span>{footer.legal}</span></div>
+  </div>
+</footer>
